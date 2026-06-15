@@ -1,0 +1,12 @@
+﻿services:
+  - type: web
+    name: falloutfanatics-urban-strife-api
+    runtime: node
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+
+
